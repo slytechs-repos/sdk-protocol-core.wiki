@@ -58,7 +58,7 @@ Pack [name="database"       ( 6/0x180), <pack not loaded>]
 Pack [name="microsoft"      ( 7/0x1C0), <pack not loaded>]
 Pack [name="authentication" ( 8/0x200), <pack not loaded>]
 ```
-> **Note!** the "options" protocol pack is "virtual" and its values are actually defined within other protocols. It is however treated like a normal protocol pack from pack management API point of view.
+> **Note!** the "options" protocol pack is "virtual" and its values are actually defined within individual protocols (ie. `Ip4Option` class). It is however treated like a normal protocol pack from pack management API point of view.
 
 ### About protocol package
 > Package: `com.slytechs.protocol`
