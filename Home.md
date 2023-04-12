@@ -46,7 +46,7 @@ The protocol API in **core-protocols** module provides base classes, interfaces 
 
 A protocol pack concept is introduced to break up groups of protocols into separate modules, but `Pack`s provide APIs for managing those separate modules by providing services such as query, loading of protocol packs, unique IDs accross packs, extendable dissectors exported to other packs and lastly high level protocol services.
 
-Try `System.out.println(Pack.listAllDeclaredPacks())` to see a list of all defined protocols and their current discovery status.
+Try `System.out.println(Pack.listAllDeclaredPacks())` to see a list of all defined protocol packs and their current discovery status.
 ```
 Pack [name="core"           ( 0/0x000), loaded=71 definitions]
 Pack [name="options"        ( 1/0x040), loaded=46 definitions]
